@@ -3,7 +3,7 @@ import requests  # type: ignore[import-not-found]
 # Hum ne apni nayi design file se components import kar liye
 import theme  # type: ignore[import-not-found]
 
-Baseurl = "http://localhost:8000/products"
+Baseurl = "https://inventory-backend-ktbp.onrender.com/products"
 
 st.set_page_config(
     page_title="Stock Command Center",
