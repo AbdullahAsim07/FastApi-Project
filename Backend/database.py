@@ -1,7 +1,10 @@
+
 import sqlite3
+import os
 
-DB_NAME = "inventory.db"
+DB_NAME = os.getenv("DATABASE_PATH", "inventory.db")
 
+import sqlite3
 def init_db():
     """Database aur Table create karne ke liye function"""
     conn = sqlite3.connect(DB_NAME)
